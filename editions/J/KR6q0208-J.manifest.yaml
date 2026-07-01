@@ -1,0 +1,588 @@
+canonical_identifier: bkk:krp/KR6q0208/J/v1
+canonical_location: https://kanripo.org/bkk/KR6q0208/J/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 集文字禪
+  identifiers:
+    krp: KR6q0208
+    cbeta: J29nB227
+    cbeta_old_id: J29nB227
+    authorityid: CA0005901
+    json_key: JB227
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J29/J29nB227.xml
+    old_id: J29nB227
+  edition:
+    short: J
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0208_000-J.yaml, hash: 'sha256:736e42e2ff7ec7e4d23e0c99491a2f1a6104b037b42f6a6913b20b24d2ca20a4'}
+  - {seq: 1, filename: KR6q0208_001-J.yaml, hash: 'sha256:49b664cda2e34d8e8e3e5266df9553189b8093bd5a67aafd92e8ae048c49813b'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0208_000-J.markers.yaml, hash: 'sha256:90158e5482bacde6b3cf8b77ced78323006dd6759100143ec9483d6ebfc239e7'}
+  - {seq: 1, role: markers, filename: assets/KR6q0208_001-J.markers.yaml, hash: 'sha256:832e22b5049c860347518396e8308f822d8d37fc1d246bf4fc49838d2f7024ce'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0208_J_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0208_J_000-mulu-2
+    span:
+    - front
+    - 0
+    - 0
+  label: 舒峻極序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0208_J_000-mulu-3
+    span:
+    - front
+    - 444
+    - 444
+  label: 杜國柱石安序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-juan-start
+    span:
+    - body
+    - 0
+    - 6152
+  label: 集文字禪
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-1
+    span:
+    - body
+    - 28
+    - 28
+  label: 乙丑元日雪霽春和人閒庭靜…
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-2
+    span:
+    - body
+    - 902
+    - 902
+  label: 元日立春
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-3
+    span:
+    - body
+    - 984
+    - 984
+  label: 贈徐方瑤山人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-4
+    span:
+    - body
+    - 1036
+    - 1036
+  label: 參同梅花六七種共廿餘株雪後盛開…
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-5
+    span:
+    - body
+    - 1296
+    - 1296
+  label: 徐方瑤琴銘
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-6
+    span:
+    - body
+    - 1347
+    - 1347
+  label: 倚春園主人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-7
+    span:
+    - body
+    - 1384
+    - 1384
+  label: 幕翠軒隔院梅花
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-8
+    span:
+    - body
+    - 1429
+    - 1429
+  label: 晚歸
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-9
+    span:
+    - body
+    - 1455
+    - 1455
+  label: 春日閒居
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-10
+    span:
+    - body
+    - 2066
+    - 2066
+  label: 又五言
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-11
+    span:
+    - body
+    - 2314
+    - 2314
+  label: 致爽亭主人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-12
+    span:
+    - body
+    - 2351
+    - 2351
+  label: 南軒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-13
+    span:
+    - body
+    - 2437
+    - 2437
+  label: 示升禪人居山
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-14
+    span:
+    - body
+    - 2473
+    - 2473
+  label: 東湖隱士
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-15
+    span:
+    - body
+    - 2566
+    - 2566
+  label: 春日同徐方瑤過憑綠軒看竹
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-16
+    span:
+    - body
+    - 2807
+    - 2807
+  label: 浩菴
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-17
+    span:
+    - body
+    - 2954
+    - 2954
+  label: 如春軒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-18
+    span:
+    - body
+    - 3138
+    - 3138
+  label: 覽秀亭
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-19
+    span:
+    - body
+    - 3173
+    - 3173
+  label: 龍華院睹浮石老和尚像兼贈主人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-20
+    span:
+    - body
+    - 3255
+    - 3255
+  label: 贈蔣鍾山
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-21
+    span:
+    - body
+    - 3308
+    - 3308
+  label: 寄湘陰潭水宗人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-22
+    span:
+    - body
+    - 3343
+    - 3343
+  label: 讀杜石安到隨草賦贈
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-23
+    span:
+    - body
+    - 3420
+    - 3420
+  label: 郊行
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-24
+    span:
+    - body
+    - 3488
+    - 3488
+  label: 題畫
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-25
+    span:
+    - body
+    - 3538
+    - 3538
+  label: 宜晚亭
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-26
+    span:
+    - body
+    - 3569
+    - 3569
+  label: 東郭楊愚如跨雙峰而園名曰倚春…
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-27
+    span:
+    - body
+    - 3767
+    - 3767
+  label: 一笑軒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-28
+    span:
+    - body
+    - 3859
+    - 3859
+  label: 繩武至自吳門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-29
+    span:
+    - body
+    - 3905
+    - 3905
+  label: 聽宛田道人彈琴
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-30
+    span:
+    - body
+    - 3978
+    - 3978
+  label: 閒行
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-31
+    span:
+    - body
+    - 4044
+    - 4044
+  label: 贈清軒主人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-32
+    span:
+    - body
+    - 4111
+    - 4111
+  label: 二月二十七日二首
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-33
+    span:
+    - body
+    - 4283
+    - 4283
+  label: 正覺寺藏閣同友人分韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-34
+    span:
+    - body
+    - 4349
+    - 4349
+  label: 過從善如來菴贈碧岩皖堂兩大士
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-35
+    span:
+    - body
+    - 4567
+    - 4567
+  label: 示虛白
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-36
+    span:
+    - body
+    - 4626
+    - 4626
+  label: 送臨同參住山
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-37
+    span:
+    - body
+    - 4656
+    - 4656
+  label: 竹琴
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-38
+    span:
+    - body
+    - 4692
+    - 4692
+  label: 新霽過憑綠軒看牡丹步韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-39
+    span:
+    - body
+    - 4778
+    - 4778
+  label: 山中人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-40
+    span:
+    - body
+    - 4846
+    - 4846
+  label: 新夏即事
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-41
+    span:
+    - body
+    - 4916
+    - 4916
+  label: 同允子納涼松下
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-42
+    span:
+    - body
+    - 4955
+    - 4955
+  label: 六月三日為先大人文貞先生四十週忌辰挂真侍膳二首
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-43
+    span:
+    - body
+    - 5159
+    - 5159
+  label: 偶成
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-44
+    span:
+    - body
+    - 5225
+    - 5225
+  label: 子雲宗人六秩
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-45
+    span:
+    - body
+    - 5336
+    - 5336
+  label: 弔黃季拙居士
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-46
+    span:
+    - body
+    - 5413
+    - 5413
+  label: 九日同諸友東嶺登高
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-47
+    span:
+    - body
+    - 5517
+    - 5517
+  label: 弔汝南宗姪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-48
+    span:
+    - body
+    - 5649
+    - 5649
+  label: 輓蔣鍾山居士
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-49
+    span:
+    - body
+    - 5782
+    - 5782
+  label: 冬日晨起主淨業盟已…
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-50
+    span:
+    - body
+    - 5900
+    - 5900
+  label: 少焉暖日臨窗枕書而臥聽彈楚明光曲…
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-51
+    span:
+    - body
+    - 6011
+    - 6011
+  label: 曲終步鑑衢外流目長吟…
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0208_J_001-mulu-52
+    span:
+    - body
+    - 6080
+    - 6080
+  label: 除日
+  type: mulu
+  level: 1
+hash: sha256:65274b7f81a7fb2861f3c352511df4683beeaaeb0471e80de548237e6a9c2dce
