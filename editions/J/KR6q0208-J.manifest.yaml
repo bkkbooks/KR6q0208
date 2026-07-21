@@ -19,17 +19,17 @@ metadata:
     short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0208_000-J.yaml, hash: 'sha256:736e42e2ff7ec7e4d23e0c99491a2f1a6104b037b42f6a6913b20b24d2ca20a4'}
+  - {seq: 0, filename: KR6q0208_000-J.yaml, hash: 'sha256:bd7cda89149a5411de8b33b59d8e42ae72acf124c3151b9e9c63e92318da7ace'}
   - {seq: 1, filename: KR6q0208_001-J.yaml, hash: 'sha256:49b664cda2e34d8e8e3e5266df9553189b8093bd5a67aafd92e8ae048c49813b'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0208_000-J.markers.yaml, hash: 'sha256:90158e5482bacde6b3cf8b77ced78323006dd6759100143ec9483d6ebfc239e7'}
+  - {seq: 0, role: markers, filename: assets/KR6q0208_000-J.markers.yaml, hash: 'sha256:c8ccdd2ac0171425994ed7cfe784259c0edf6bed7a8c38f1331643fff1106954'}
   - {seq: 1, role: markers, filename: assets/KR6q0208_001-J.markers.yaml, hash: 'sha256:832e22b5049c860347518396e8308f822d8d37fc1d246bf4fc49838d2f7024ce'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6q0208_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0208_J_000-mulu-2
     span:
-    - front
+    - body
     - 0
     - 0
   label: 舒峻極序
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0208_J_000-mulu-3
     span:
-    - front
+    - body
     - 444
     - 444
   label: 杜國柱石安序
@@ -585,4 +585,4 @@ table_of_contents:
   label: 除日
   type: mulu
   level: 1
-hash: sha256:65274b7f81a7fb2861f3c352511df4683beeaaeb0471e80de548237e6a9c2dce
+hash: sha256:6b2aacf3a47400c4fe43bee417d4ef6e21312dae1297dd37b43245bafbe45b64
